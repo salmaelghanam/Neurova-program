@@ -1,0 +1,6 @@
+streamlit
+nltk
+emoji
+pandas
+# the models were trained with this exact scikit-learn version
+scikit-learn==1.6.1
